@@ -85,3 +85,7 @@ VAR TreatRate = CALCULATE(AVERAGE(vw_irrops_ab_experiment_results[repeat_booking
 VAR CtrlRate = CALCULATE(AVERAGE(vw_irrops_ab_experiment_results[repeat_booking_rate_pct]), vw_irrops_ab_experiment_results[experiment_group] = "Control_Standard") / 100
 RETURN TreatRate - CtrlRate
 ```
+
+Disclaimer
+
+AeroPulse is a fictional aviation brand created strictly for data analytics and business intelligence portfolio demonstration. All flight operations, customer experience scores, loyalty tiers, and A/B experiment datasets in this repository are synthetically generated and do not represent proprietary data, operational metrics, or official affiliations with any real-world airline.
